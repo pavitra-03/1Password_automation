@@ -9,7 +9,7 @@ if not API_TOKEN:
     print("Error: ONEPASSWORD_EVENTS_TOKEN variable not set.")
     sys.exit(1)
 
-BASE_URL = "https://events.1password.com/api/v2"
+BASE_URL = "https://team-sacumen1.1password.com/api/v2"
 STATE_FILE = "1password_cursors.json"
 LOG_OUTPUT_FILE = "1password_events.log"
 
